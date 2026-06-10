@@ -22,7 +22,7 @@ archive_file :: proc(dir, dest_dir, filename: string) -> bool {
 		return false
 	}
 
-	fmt.printfln("done backup: %s", new_path)
+	fmt.printfln("done archive: %s", new_path)
 	return true
 }
 
